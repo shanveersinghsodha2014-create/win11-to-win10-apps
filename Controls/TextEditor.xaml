@@ -1,0 +1,5 @@
+﻿<UserControl x:Class=""ModPad.Controls.TextEditor"" xmlns=""http://schemas.microsoft.com/winfx/2006/xaml/presentation"" xmlns:x=""http://schemas.microsoft.com/winfx/2006/xaml"">
+  <Grid Background=""{DynamicResource EditorBackgroundBrush}"">
+    <TextBox x:Name=""EditorBox"" AcceptsReturn=""True"" AcceptsTab=""True"" TextWrapping=""Wrap"" FontSize=""14"" Background=""{DynamicResource EditorBackgroundBrush}"" Foreground=""{DynamicResource EditorForegroundBrush}"" VerticalScrollBarVisibility=""Auto"" HorizontalScrollBarVisibility=""Auto""/>
+  </Grid>
+</UserControl>

@@ -1,0 +1,7 @@
+﻿<UserControl x:Class=""ModPad.Controls.BinaryEditor"" xmlns=""http://schemas.microsoft.com/winfx/2006/xaml/presentation"" xmlns:x=""http://schemas.microsoft.com/winfx/2006/xaml"">
+  <Grid Background=""{DynamicResource EditorBackgroundBrush}"">
+    <ScrollViewer VerticalScrollBarVisibility=""Auto"" HorizontalScrollBarVisibility=""Auto"">
+      <TextBox x:Name=""HexBox"" FontFamily=""Consolas"" FontSize=""14"" Background=""{DynamicResource EditorBackgroundBrush}"" Foreground=""{DynamicResource EditorForegroundBrush}"" IsReadOnly=""False"" AcceptsReturn=""True"" AcceptsTab=""True"" VerticalScrollBarVisibility=""Auto"" HorizontalScrollBarVisibility=""Auto"" TextWrapping=""NoWrap""/>
+    </ScrollViewer>
+  </Grid>
+</UserControl>
